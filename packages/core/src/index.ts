@@ -23,4 +23,8 @@ export {
   setSessionCookie,
   getSessionCookie,
   clearSessionCookie,
+  clearSegmentoCookies,
+  REF_COOKIE,
+  IMPRESSION_COOKIE,
+  SEGMENTO_COOKIES,
 } from "./cookies.js";

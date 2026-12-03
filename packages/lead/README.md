@@ -29,7 +29,17 @@ const { referral_code } = await segmento.createReferral({
 
 `referral_code` in the response is the newly generated code for this user to share.
 
-The referral code from `?ref=` (or the `sgm_ref` session cookie set by `@segmento/core` or `@segmento/analytics`) is included in the submission automatically — no need to read it manually.
+The referral code from `?ref=` (or the `sgm_ref` session cookie set by `@segmento/core`) is included in the submission automatically — no need to read it manually.
+
+### Clearing cookies
+
+`clearSegmentoCookies` is re-exported from `@segmento/core`. Call it when a visitor declines cookies:
+
+```ts
+import { clearSegmentoCookies } from "@segmento/lead";
+
+consentBanner.onDecline(clearSegmentoCookies);
+```
 
 ### With wallet proof
 

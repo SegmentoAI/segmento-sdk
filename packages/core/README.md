@@ -20,6 +20,18 @@ import { SegmentoClient } from "@segmento/core";
 SegmentoClient.init("your_project_token");
 ```
 
+### Clearing cookies (cookie consent)
+
+The SDK sets two session cookies: `sgm_ref` (the referral code from `?ref=`) and `sgm_impression_sent` (prevents duplicate impressions). Consent handling is up to your site. If a visitor declines cookies, call `clearSegmentoCookies()`, for example from your consent manager's decline callback:
+
+```ts
+import { clearSegmentoCookies } from "@segmento/core";
+
+consentBanner.onDecline(clearSegmentoCookies);
+```
+
+It is safe to call at any time, even before `init()`. It clears only Segmento cookies. Calling `SegmentoClient.init()` again sets them again, so don't re-initialise for visitors who declined. The cookie names are exported as `REF_COOKIE`, `IMPRESSION_COOKIE` and `SEGMENTO_COOKIES`.
+
 ### Access the instance anywhere
 
 ```ts

@@ -8,11 +8,13 @@ import {
   redeemReferral,
 } from "./api.js";
 import { getReferralCode } from "./referral.js";
-import { getSessionCookie, setSessionCookie } from "./cookies.js";
+import {
+  getSessionCookie,
+  setSessionCookie,
+  REF_COOKIE,
+  IMPRESSION_COOKIE,
+} from "./cookies.js";
 import type { ApiOptions, MetaValue, SubmitLeadRequest } from "./types.js";
-
-const REF_COOKIE = "sgm_ref";
-const IMPRESSION_COOKIE = "sgm_impression_sent";
 
 export function sendImpression(options: ApiOptions = {}): void {
   const ref = getReferralCode();

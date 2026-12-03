@@ -1,12 +1,10 @@
-import { getReferralCode, getSessionCookie } from "@segmento/core";
+import { getReferralCode, getSessionCookie, REF_COOKIE } from "@segmento/core";
 import type {
   CreateReferralParams,
   ReferralPayload,
   ReferralResponse,
   SegmentoConfig,
 } from "./types.js";
-
-const REF_COOKIE = "sgm_ref";
 
 const DEFAULT_ENDPOINT = "https://referral.segmento.tech/manager-api";
 
