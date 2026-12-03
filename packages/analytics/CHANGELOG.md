@@ -1,5 +1,12 @@
 # @segmento/analytics
 
+## 0.5.5
+
+### Patch Changes
+
+- Updated dependencies [53c8351]
+  - @segmento/core@0.13.0
+
 ## 0.5.4
 
 ### Patch Changes

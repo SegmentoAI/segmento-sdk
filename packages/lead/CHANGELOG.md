@@ -1,5 +1,17 @@
 # @segmento/lead
 
+## 0.6.0
+
+### Minor Changes
+
+- 53c8351: Add `clearSegmentoCookies()` to remove all cookies set by the SDK (e.g. when a visitor declines cookies). Export cookie name constants `REF_COOKIE`, `IMPRESSION_COOKIE` and `SEGMENTO_COOKIES`.
+
+### Patch Changes
+
+- 2902927: Update default endpoint
+- Updated dependencies [53c8351]
+  - @segmento/core@0.13.0
+
 ## 0.5.11
 
 ### Patch Changes
