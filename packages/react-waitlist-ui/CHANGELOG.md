@@ -1,5 +1,13 @@
 # @segmento/react-waitlist-ui
 
+## 0.3.14
+
+### Patch Changes
+
+- Updated dependencies [53c8351]
+  - @segmento/core@0.13.0
+  - @segmento/waitlist-ui@0.7.14
+
 ## 0.3.13
 
 ### Patch Changes

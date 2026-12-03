@@ -1,6 +1,6 @@
 {
   "name": "@segmento/analytics",
-  "version": "0.5.4",
+  "version": "0.5.5",
   "description": "Segmento analytics — referral impression tracking",
   "repository": {
     "type": "git",

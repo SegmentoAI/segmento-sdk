@@ -1,5 +1,12 @@
 # @segmento/solana
 
+## 0.2.14
+
+### Patch Changes
+
+- Updated dependencies [53c8351]
+  - @segmento/core@0.13.0
+
 ## 0.2.13
 
 ### Patch Changes
